@@ -1,0 +1,16 @@
+{
+    "name": "inventech/sistem-inventory",
+    "description": "Sistem Inventory - Kelola stok barang masuk & keluar",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {},
+        "files": []
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
